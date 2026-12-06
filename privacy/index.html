@@ -3,37 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>mkizilAI Privacy Policy</title>
+  <title>Kovan Privacy Policy</title>
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
   <main>
-    <h1>mkizilAI Privacy Policy</h1>
-    <p class="meta">Last updated: 29 October 2026 · Contact: hasangonen91@gmail.com</p>
+    <p class="links"><a href="../">Kovan</a> · <a href="../license/">License &amp; Terms</a> · <a href="../privacy/">Privacy</a></p>
+    <h1>Kovan Privacy Policy</h1>
+    <p class="meta">Last updated: 6 December 2026 · Contact: hasangonen91@gmail.com</p>
+    <p>Kovan (formerly mkizilAI / Apex AI Code) is an AI coding assistant for VS Code, JetBrains IDEs, the desktop and the terminal. This policy explains where your data goes when you use it.</p>
 
-    <p>mkizilAI is an AI coding assistant plugin for JetBrains IDEs and VS Code.</p>
-
-    <h2>What the plugin sends</h2>
-    <p>When you use the chat, the plugin sends the following to the mkizilAI service (a Cloudflare Worker operated by the vendor):</p>
+    <h2>Three ways Kovan reaches a model</h2>
+    <p>You choose the route. Every answer shows a badge telling you which route your request took.</p>
     <ul>
-      <li>the messages you type,</li>
-      <li>code, files, images or screenshots that you select or attach, and, in agent mode, the file names and file contents the agent reads from your open project,</li>
-      <li>your access code (to authenticate you), and the model you selected.</li>
+      <li><strong>Your own API key.</strong> Requests go directly from your computer to the provider you chose (for example OpenAI, Anthropic, Google Gemini, Groq, OpenRouter). They do not pass through any server operated by us. Your key is stored only on your device, in the operating system's secure storage (VS Code SecretStorage, JetBrains PasswordSafe) or in a local file readable only by you (<code>~/.apex/config.json</code>, mode 0600).</li>
+      <li><strong>Keyless free models.</strong> Requests go directly from your computer to a free public model endpoint. They do not pass through our servers.</li>
+      <li><strong>Kovan hosted pool (optional, access code required).</strong> Requests go to the Kovan service, a Cloudflare Worker we operate, which forwards them to third-party model providers.</li>
     </ul>
-    <p>The plugin does <strong>not</strong> read files outside your project without asking, and it refuses to read common secret locations such as <code>.env</code> and <code>.ssh</code>.</p>
+
+    <h2>What is sent</h2>
+    <p>When you use the chat or agent, Kovan sends the messages you type, the code, files, images or screenshots you select or attach, and, in agent mode, the names and contents of files the agent reads from your open project. On the hosted pool it also sends your access code and the model you selected.</p>
+    <p>Kovan does not read files outside your project without asking. It never sends <code>.env</code> files, private keys or certificates, and it masks secrets it detects in prompts, tool output and logs before they leave your computer.</p>
 
     <h2>Who receives it</h2>
-    <p>The service forwards your request to third-party language-model providers in order to generate an answer. These may include Cloudflare Workers AI, NVIDIA, Groq, Cerebras, Google, Mistral, OpenRouter, GitHub Models and others. Each provider processes the data under its own terms and privacy policy. Do not use the plugin with confidential, proprietary or personal data unless your organization allows it.</p>
+    <p>On the first two routes, only the provider you chose. On the hosted pool, the Kovan service forwards your request to one or more providers in order to answer it. These may include Cloudflare Workers AI, Google, Groq, Cerebras, Mistral, NVIDIA, OpenRouter, OVHcloud and others. Each provider processes data under its own terms and privacy policy. Do not send confidential, proprietary or personal data unless your organization allows it.</p>
 
     <h2>Storage</h2>
     <ul>
-      <li>Chat history is stored locally on your computer (inside your IDE configuration).</li>
-      <li>The service does not store your messages, code or images in a database. The Cloudflare Worker does not write request logs to long-term storage. Cloudflare may process and briefly retain standard request metadata (such as IP address, time and response status) for security, abuse prevention and reliability, normally for no more than a few days.</li>
+      <li>Chat history, checkpoints and settings are stored locally on your computer.</li>
+      <li>The Kovan service does not store your messages, code or images in a database and does not write request contents to long-term logs. It keeps anonymous per-model statistics (such as response time and error counts) to route requests. Cloudflare may briefly retain standard request metadata (such as IP address, time and response status) for security and abuse prevention, normally for no more than a few days.</li>
       <li>Access codes are used only to authenticate requests and for rate limiting; they are not linked to the content of your conversations.</li>
     </ul>
 
     <h2>Your choices</h2>
-    <p>You decide what code is shared. You can stop using the plugin at any time and remove it from your IDE. To request deletion of any data held by the service, write to the contact address above.</p>
+    <p>You decide what is shared and which route is used. You can remove Kovan at any time. To request deletion of any data held by the service, write to the contact address above.</p>
 
     <h2>Changes</h2>
     <p>We may update this policy; the date above shows the latest version.</p>

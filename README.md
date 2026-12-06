@@ -1,21 +1,21 @@
-# mkizilai-legal
+# Kovan legal pages
 
-Public legal pages for **mkizilAI** — an AI coding assistant plugin for JetBrains IDEs and VS Code.
+Public license, terms of use and privacy policy for **Kovan** (formerly mkizilAI / Apex AI Code), an open-source AI coding agent for VS Code, JetBrains IDEs, the desktop and the terminal.
 
 ## Live pages
 
 - Home: https://hasangonen91.github.io/mkizilai-legal/
-- License: https://hasangonen91.github.io/mkizilai-legal/license/
-- Privacy Policy: https://hasangonen91.github.io/mkizilai-legal/privacy/
+- License and terms: https://hasangonen91.github.io/mkizilai-legal/license/
+- Privacy policy: https://hasangonen91.github.io/mkizilai-legal/privacy/
+
+The URLs are unchanged so that existing marketplace listings keep working.
 
 ## Contents
 
-- `index.html` — landing page with links
-- `license/index.html` — End User License Agreement
-- `privacy/index.html` — Privacy Policy
-- `style.css` — shared stylesheet
-- `mkizilai-license.md` — Markdown source of the license
-- `mkizilai-privacy-policy.md` — Markdown source of the privacy policy
+- `index.html`: landing page
+- `license/index.html`: license (Apache-2.0) and terms of use for the hosted service
+- `privacy/index.html`: privacy policy
+- `kovan-terms.md`, `kovan-privacy-policy.md`: Markdown sources
+- `style.css`: shared stylesheet
 
-Plain HTML and CSS only. No framework, no build step, no dependencies.
-Hosted with GitHub Pages from the `main` branch root.
+Plain HTML and CSS, no build step. Hosted with GitHub Pages from the `main` branch root.
